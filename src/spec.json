@@ -1,0 +1,420 @@
+{
+  "title": "Controllo degli atti",
+  "description": "Seleziona un campione, registra i controlli e prepara verbali e direttive con criticità e rimedi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "quadro-controlli",
+      "title": "Quadro controlli",
+      "description": "Atti da verificare, criticità rilevate e scadenze vicine.",
+      "metrics": [
+        {
+          "label": "Atti da controllare",
+          "value": "8"
+        },
+        {
+          "label": "Controlli in corso",
+          "value": "6"
+        },
+        {
+          "label": "Criticità aperte",
+          "value": "3"
+        },
+        {
+          "label": "Verbali da chiudere",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Criticità"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Determinazione",
+          "Servizi Lumo",
+          "08/06/2026",
+          "Da controllare",
+          "Da verificare"
+        ],
+        [
+          "Liquidazione 09",
+          "Atto di liquidazione",
+          "Opere Vela",
+          "09/06/2026",
+          "In verifica",
+          "Nessuna rilevata"
+        ],
+        [
+          "Ordinanza 06",
+          "Ordinanza",
+          "Territorio Nubi",
+          "10/06/2026",
+          "In verifica",
+          "Motivazione da chiarire"
+        ],
+        [
+          "Contratto 11",
+          "Contratto",
+          "Servizi Lumo",
+          "11/06/2026",
+          "Da controllare",
+          "Da verificare"
+        ],
+        [
+          "Decreto 05",
+          "Decreto",
+          "Personale Vela",
+          "12/06/2026",
+          "In verifica",
+          "Nessuna rilevata"
+        ],
+        [
+          "Determinazione 15",
+          "Determinazione",
+          "Opere Vela",
+          "13/06/2026",
+          "Criticità rilevata",
+          "Riferimento al piano da integrare"
+        ],
+        [
+          "Liquidazione 10",
+          "Atto di liquidazione",
+          "Territorio Nubi",
+          "14/06/2026",
+          "Da controllare",
+          "Da verificare"
+        ],
+        [
+          "Ordinanza 07",
+          "Ordinanza",
+          "Personale Vela",
+          "15/06/2026",
+          "Verbale da chiudere",
+          "Rimedio da indicare"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Criticità"
+      ]
+    },
+    {
+      "id": "campione-atti",
+      "title": "Campione atti",
+      "description": "Registra gli atti estratti e il motivo della selezione.",
+      "metrics": [
+        {
+          "label": "Atti nel campione",
+          "value": "8"
+        },
+        {
+          "label": "Tipi di atto",
+          "value": "5"
+        },
+        {
+          "label": "Uffici coinvolti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data estrazione",
+        "Motivo",
+        "Esito acquisizione"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Determinazione",
+          "Servizi Lumo",
+          "08/06/2026",
+          "Estrazione periodica",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 09",
+          "Atto di liquidazione",
+          "Opere Vela",
+          "08/06/2026",
+          "Campione casuale",
+          "Acquisito"
+        ],
+        [
+          "Ordinanza 06",
+          "Ordinanza",
+          "Territorio Nubi",
+          "09/06/2026",
+          "Estrazione periodica",
+          "Acquisito"
+        ],
+        [
+          "Contratto 11",
+          "Contratto",
+          "Servizi Lumo",
+          "09/06/2026",
+          "Campione casuale",
+          "Da acquisire"
+        ],
+        [
+          "Decreto 05",
+          "Decreto",
+          "Personale Vela",
+          "10/06/2026",
+          "Estrazione periodica",
+          "Acquisito"
+        ],
+        [
+          "Determinazione 15",
+          "Determinazione",
+          "Opere Vela",
+          "10/06/2026",
+          "Campione casuale",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 10",
+          "Atto di liquidazione",
+          "Territorio Nubi",
+          "11/06/2026",
+          "Estrazione periodica",
+          "Acquisito"
+        ],
+        [
+          "Ordinanza 07",
+          "Ordinanza",
+          "Personale Vela",
+          "11/06/2026",
+          "Campione casuale",
+          "Da acquisire"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data estrazione",
+        "Motivo",
+        "Esito acquisizione"
+      ]
+    },
+    {
+      "id": "verifiche-e-direttive",
+      "title": "Verifiche e direttive",
+      "description": "Annota la regola controllata, la criticità e il rimedio proposto.",
+      "metrics": [
+        {
+          "label": "Verifiche concluse",
+          "value": "5"
+        },
+        {
+          "label": "Rimedi da attuare",
+          "value": "3"
+        },
+        {
+          "label": "Direttive preparate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Ambito verificato",
+        "Riferimento",
+        "Esito",
+        "Criticità",
+        "Rimedio"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Regolarità contabile",
+          "Regole interne Lumo",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno"
+        ],
+        [
+          "Liquidazione 09",
+          "Documenti di spesa",
+          "Regole interne Vela",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno"
+        ],
+        [
+          "Ordinanza 06",
+          "Motivazione",
+          "Indirizzi Nubi",
+          "Da integrare",
+          "Motivazione incompleta",
+          "Aggiungere le ragioni della decisione"
+        ],
+        [
+          "Contratto 11",
+          "Coerenza con la programmazione",
+          "Piano Lumo",
+          "Da verificare",
+          "Riferimento non trovato",
+          "Collegare l'atto al piano approvato"
+        ],
+        [
+          "Decreto 05",
+          "Regolarità amministrativa",
+          "Regole interne Vela",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno"
+        ],
+        [
+          "Determinazione 15",
+          "Coerenza con la programmazione",
+          "Piano Vela",
+          "Da integrare",
+          "Richiamo al piano incompleto",
+          "Completare il riferimento nel testo"
+        ],
+        [
+          "Liquidazione 10",
+          "Regolarità contabile",
+          "Regole interne Nubi",
+          "In verifica",
+          "Da verificare",
+          "Da definire"
+        ],
+        [
+          "Ordinanza 07",
+          "Forma e motivazione",
+          "Regole interne Vela",
+          "Direttiva pronta",
+          "Rimedio da attuare",
+          "Rivedere il testo prima della chiusura"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Ambito verificato",
+        "Riferimento",
+        "Esito",
+        "Criticità",
+        "Rimedio"
+      ]
+    },
+    {
+      "id": "verbali",
+      "title": "Verbali",
+      "description": "Segui la preparazione del verbale e le azioni concordate.",
+      "metrics": [
+        {
+          "label": "Verbali da preparare",
+          "value": "2"
+        },
+        {
+          "label": "In revisione",
+          "value": "3"
+        },
+        {
+          "label": "Chiusi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Verbale",
+        "Periodo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Azioni da seguire"
+      ],
+      "rows": [
+        [
+          "Verbale 01",
+          "Giugno 2026",
+          "Servizi Lumo",
+          "12/06/2026",
+          "In revisione",
+          "Confermare esito"
+        ],
+        [
+          "Verbale 02",
+          "Giugno 2026",
+          "Opere Vela",
+          "13/06/2026",
+          "Da preparare",
+          "Raccogliere rilievi"
+        ],
+        [
+          "Verbale 03",
+          "Giugno 2026",
+          "Territorio Nubi",
+          "14/06/2026",
+          "In revisione",
+          "Inserire rimedio"
+        ],
+        [
+          "Verbale 04",
+          "Giugno 2026",
+          "Personale Vela",
+          "15/06/2026",
+          "Chiuso",
+          "Nessuna"
+        ],
+        [
+          "Verbale 05",
+          "Maggio 2026",
+          "Servizi Lumo",
+          "29/05/2026",
+          "Chiuso",
+          "Nessuna"
+        ],
+        [
+          "Verbale 06",
+          "Maggio 2026",
+          "Opere Vela",
+          "28/05/2026",
+          "Da preparare",
+          "Riepilogare le criticità"
+        ],
+        [
+          "Verbale 07",
+          "Maggio 2026",
+          "Territorio Nubi",
+          "27/05/2026",
+          "In revisione",
+          "Verificare le direttive"
+        ],
+        [
+          "Verbale 08",
+          "Maggio 2026",
+          "Personale Vela",
+          "26/05/2026",
+          "Chiuso",
+          "Nessuna"
+        ]
+      ],
+      "form": [
+        "Verbale",
+        "Periodo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Azioni da seguire"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}

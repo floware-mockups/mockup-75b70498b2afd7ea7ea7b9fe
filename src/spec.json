@@ -408,6 +408,160 @@
       }
     },
     {
+      "id": "chiarimenti-rimedi",
+      "title": "Chiarimenti e rimedi",
+      "description": "Registra le richieste di chiarimenti, i termini di risposta e i rimedi adottati.",
+      "metrics": [
+        {
+          "label": "Richieste registrate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa o aperte",
+          "value": "4"
+        },
+        {
+          "label": "Scadute",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Settore",
+        "Richiesta di chiarimenti",
+        "Data invio",
+        "Termine di risposta",
+        "Riscontro ricevuto",
+        "Rimedio adottato",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Servizi sociali e scolastici",
+          "Precisare i criteri utilizzati per la valutazione.",
+          "01/06/2026",
+          "16/06/2026",
+          "In attesa",
+          "Nessuno",
+          "Scaduta"
+        ],
+        [
+          "Ordinanza 06",
+          "Urbanistica ed edilizia privata",
+          "Integrare le motivazioni della decisione.",
+          "08/06/2026",
+          "23/06/2026",
+          "Ricevuto il 18/06/2026",
+          "Integrazione",
+          "Chiusa"
+        ],
+        [
+          "Contratto 11",
+          "Servizi sociali e scolastici",
+          "Indicare il riferimento alla programmazione approvata.",
+          "12/06/2026",
+          "27/06/2026",
+          "In attesa",
+          "Nessuno",
+          "In attesa"
+        ],
+        [
+          "Determinazione 15",
+          "Lavori pubblici",
+          "Completare il richiamo al piano dei rischi corruttivi.",
+          "02/06/2026",
+          "17/06/2026",
+          "Nessun riscontro",
+          "Rettifica",
+          "Scaduta"
+        ],
+        [
+          "Liquidazione 10",
+          "Urbanistica ed edilizia privata",
+          "Chiarire la documentazione a supporto della liquidazione.",
+          "15/06/2026",
+          "30/06/2026",
+          "In attesa",
+          "Nessuno",
+          "Aperta"
+        ],
+        [
+          "Ordinanza 07",
+          "Personale e organizzazione",
+          "Specificare le misure correttive per gli atti futuri.",
+          "03/06/2026",
+          "18/06/2026",
+          "Ricevuto il 16/06/2026",
+          "Direttiva per atti futuri",
+          "Chiusa"
+        ],
+        [
+          "Decreto 05",
+          "Personale e organizzazione",
+          "Confermare la completezza degli allegati richiamati.",
+          "17/06/2026",
+          "02/07/2026",
+          "In attesa",
+          "Nessuno",
+          "In attesa"
+        ],
+        [
+          "Liquidazione 09",
+          "Lavori pubblici",
+          "Precisare la corrispondenza tra spesa e documenti acquisiti.",
+          "18/06/2026",
+          "03/07/2026",
+          "In attesa",
+          "Nessuno",
+          "Aperta"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Settore",
+        "Richiesta di chiarimenti",
+        "Data invio",
+        "Termine di risposta",
+        "Riscontro ricevuto",
+        "Rimedio adottato",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Scaduta",
+            "tone": "red",
+            "label": "Scaduta"
+          }
+        ],
+        "fields": [
+          {
+            "column": 6,
+            "options": [
+              "Nessuno",
+              "Rettifica",
+              "Integrazione",
+              "Annullamento in autotutela",
+              "Direttiva per atti futuri"
+            ]
+          },
+          {
+            "column": 7,
+            "options": [
+              "Aperta",
+              "In attesa",
+              "Scaduta",
+              "Chiusa"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "verbali",
       "title": "Verbali",
       "description": "Segui la preparazione del verbale e le azioni concordate.",
@@ -537,6 +691,14 @@
       "role": "section",
       "pageId": "quadro-controlli",
       "position": "top"
+    },
+    {
+      "name": "TrasmissioneEsiti",
+      "title": "Trasmissione esiti",
+      "description": "Trasmissioni dimostrative e schema riepilogativo dei controlli per periodo.",
+      "role": "section",
+      "pageId": "verbali",
+      "position": "bottom"
     }
   ]
 }

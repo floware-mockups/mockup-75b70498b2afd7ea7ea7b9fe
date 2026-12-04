@@ -31,7 +31,9 @@
         "Ufficio",
         "Data",
         "Stato",
-        "Criticità"
+        "Criticità",
+        "Sessione",
+        "Scadenza chiarimenti"
       ],
       "rows": [
         [
@@ -40,7 +42,9 @@
           "Servizi sociali e scolastici",
           "08/06/2026",
           "Da controllare",
-          "Da verificare"
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Liquidazione 09",
@@ -48,7 +52,9 @@
           "Lavori pubblici",
           "09/06/2026",
           "In verifica",
-          "Nessuna rilevata"
+          "Nessuna rilevata",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Ordinanza 06",
@@ -56,7 +62,9 @@
           "Urbanistica ed edilizia privata",
           "10/06/2026",
           "In verifica",
-          "Motivazione da chiarire"
+          "Motivazione da chiarire",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Contratto 11",
@@ -64,7 +72,9 @@
           "Servizi sociali e scolastici",
           "11/06/2026",
           "Da controllare",
-          "Da verificare"
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Decreto 05",
@@ -72,7 +82,9 @@
           "Personale e organizzazione",
           "12/06/2026",
           "In verifica",
-          "Nessuna rilevata"
+          "Nessuna rilevata",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Determinazione 15",
@@ -80,7 +92,9 @@
           "Lavori pubblici",
           "13/06/2026",
           "Criticità rilevata",
-          "Riferimento al piano da integrare"
+          "Riferimento al piano da integrare",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Liquidazione 10",
@@ -88,7 +102,9 @@
           "Urbanistica ed edilizia privata",
           "14/06/2026",
           "Da controllare",
-          "Da verificare"
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
         ],
         [
           "Ordinanza 07",
@@ -96,7 +112,9 @@
           "Personale e organizzazione",
           "15/06/2026",
           "Verbale da chiudere",
-          "Rimedio da indicare"
+          "Rimedio da indicare",
+          "1° semestre 2026",
+          "—"
         ]
       ],
       "form": [
@@ -105,8 +123,40 @@
         "Ufficio",
         "Data",
         "Stato",
-        "Criticità"
-      ]
+        "Criticità",
+        "Sessione",
+        "Scadenza chiarimenti"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "Da controllare",
+              "In verifica",
+              "Chiarimenti richiesti",
+              "Criticità rilevata",
+              "Verbale da chiudere",
+              "Conforme",
+              "Concluso"
+            ]
+          },
+          {
+            "column": 6,
+            "options": [
+              "1° semestre 2026",
+              "2° semestre 2026"
+            ]
+          },
+          {
+            "column": 7,
+            "validation": {
+              "kind": "date"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "campione-atti",
@@ -479,6 +529,14 @@
       "description": "Checklist collegata alla riga, riconoscimento PNRR e aggiornamento dell’esito in memoria.",
       "role": "detail",
       "pageId": "verifiche-e-direttive"
+    },
+    {
+      "name": "PianoControlli",
+      "title": "Piano dei controlli",
+      "description": "Sessioni modificabili, indicatori dinamici e analisi delle criticità per settore e tipo.",
+      "role": "section",
+      "pageId": "quadro-controlli",
+      "position": "top"
     }
   ]
 }

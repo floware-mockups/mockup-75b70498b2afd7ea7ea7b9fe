@@ -37,7 +37,7 @@
         [
           "Determinazione 14",
           "Determinazione",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "08/06/2026",
           "Da controllare",
           "Da verificare"
@@ -45,7 +45,7 @@
         [
           "Liquidazione 09",
           "Atto di liquidazione",
-          "Opere Vela",
+          "Lavori pubblici",
           "09/06/2026",
           "In verifica",
           "Nessuna rilevata"
@@ -53,7 +53,7 @@
         [
           "Ordinanza 06",
           "Ordinanza",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "10/06/2026",
           "In verifica",
           "Motivazione da chiarire"
@@ -61,7 +61,7 @@
         [
           "Contratto 11",
           "Contratto",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "11/06/2026",
           "Da controllare",
           "Da verificare"
@@ -69,7 +69,7 @@
         [
           "Decreto 05",
           "Decreto",
-          "Personale Vela",
+          "Personale e organizzazione",
           "12/06/2026",
           "In verifica",
           "Nessuna rilevata"
@@ -77,7 +77,7 @@
         [
           "Determinazione 15",
           "Determinazione",
-          "Opere Vela",
+          "Lavori pubblici",
           "13/06/2026",
           "Criticità rilevata",
           "Riferimento al piano da integrare"
@@ -85,7 +85,7 @@
         [
           "Liquidazione 10",
           "Atto di liquidazione",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "14/06/2026",
           "Da controllare",
           "Da verificare"
@@ -93,7 +93,7 @@
         [
           "Ordinanza 07",
           "Ordinanza",
-          "Personale Vela",
+          "Personale e organizzazione",
           "15/06/2026",
           "Verbale da chiudere",
           "Rimedio da indicare"
@@ -111,15 +111,15 @@
     {
       "id": "campione-atti",
       "title": "Campione atti",
-      "description": "Registra gli atti estratti e il motivo della selezione.",
+      "description": "Registra gli atti estratti: 5% del totale per ciascuna tipologia ordinaria e controllo integrale (100%) per gli atti PNRR.",
       "metrics": [
         {
           "label": "Atti nel campione",
-          "value": "8"
+          "value": "10"
         },
         {
           "label": "Tipi di atto",
-          "value": "5"
+          "value": "6"
         },
         {
           "label": "Uffici coinvolti",
@@ -131,73 +131,89 @@
         "Tipo",
         "Ufficio",
         "Data estrazione",
-        "Motivo",
+        "Percentuale di estrazione",
         "Esito acquisizione"
       ],
       "rows": [
         [
           "Determinazione 14",
           "Determinazione",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "08/06/2026",
-          "Estrazione periodica",
+          "5%",
           "Acquisito"
         ],
         [
           "Liquidazione 09",
           "Atto di liquidazione",
-          "Opere Vela",
+          "Lavori pubblici",
           "08/06/2026",
-          "Campione casuale",
+          "5%",
           "Acquisito"
         ],
         [
           "Ordinanza 06",
           "Ordinanza",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "09/06/2026",
-          "Estrazione periodica",
+          "5%",
           "Acquisito"
         ],
         [
           "Contratto 11",
           "Contratto",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "09/06/2026",
-          "Campione casuale",
+          "5%",
           "Da acquisire"
         ],
         [
           "Decreto 05",
           "Decreto",
-          "Personale Vela",
+          "Personale e organizzazione",
           "10/06/2026",
-          "Estrazione periodica",
+          "5%",
           "Acquisito"
         ],
         [
           "Determinazione 15",
           "Determinazione",
-          "Opere Vela",
+          "Lavori pubblici",
           "10/06/2026",
-          "Campione casuale",
+          "5%",
           "Acquisito"
         ],
         [
           "Liquidazione 10",
           "Atto di liquidazione",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "11/06/2026",
-          "Estrazione periodica",
+          "5%",
           "Acquisito"
         ],
         [
           "Ordinanza 07",
           "Ordinanza",
-          "Personale Vela",
+          "Personale e organizzazione",
           "11/06/2026",
-          "Campione casuale",
+          "5%",
           "Da acquisire"
+        ],
+        [
+          "Determinazione 16",
+          "Atto PNRR",
+          "Lavori pubblici",
+          "12/06/2026",
+          "100%",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 11",
+          "Atto PNRR",
+          "Servizi sociali e scolastici",
+          "12/06/2026",
+          "100%",
+          "Acquisito"
         ]
       ],
       "form": [
@@ -205,7 +221,7 @@
         "Tipo",
         "Ufficio",
         "Data estrazione",
-        "Motivo",
+        "Percentuale di estrazione",
         "Esito acquisizione"
       ]
     },
@@ -340,7 +356,7 @@
         [
           "Verbale 01",
           "Giugno 2026",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "12/06/2026",
           "In revisione",
           "Confermare esito"
@@ -348,7 +364,7 @@
         [
           "Verbale 02",
           "Giugno 2026",
-          "Opere Vela",
+          "Lavori pubblici",
           "13/06/2026",
           "Da preparare",
           "Raccogliere rilievi"
@@ -356,7 +372,7 @@
         [
           "Verbale 03",
           "Giugno 2026",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "14/06/2026",
           "In revisione",
           "Inserire rimedio"
@@ -364,7 +380,7 @@
         [
           "Verbale 04",
           "Giugno 2026",
-          "Personale Vela",
+          "Personale e organizzazione",
           "15/06/2026",
           "Chiuso",
           "Nessuna"
@@ -372,7 +388,7 @@
         [
           "Verbale 05",
           "Maggio 2026",
-          "Servizi Lumo",
+          "Servizi sociali e scolastici",
           "29/05/2026",
           "Chiuso",
           "Nessuna"
@@ -380,7 +396,7 @@
         [
           "Verbale 06",
           "Maggio 2026",
-          "Opere Vela",
+          "Lavori pubblici",
           "28/05/2026",
           "Da preparare",
           "Riepilogare le criticità"
@@ -388,7 +404,7 @@
         [
           "Verbale 07",
           "Maggio 2026",
-          "Territorio Nubi",
+          "Urbanistica ed edilizia privata",
           "27/05/2026",
           "In revisione",
           "Verificare le direttive"
@@ -396,7 +412,7 @@
         [
           "Verbale 08",
           "Maggio 2026",
-          "Personale Vela",
+          "Personale e organizzazione",
           "26/05/2026",
           "Chiuso",
           "Nessuna"
@@ -416,5 +432,15 @@
   "theme": {
     "palette": "bordeaux-oro",
     "fonts": "classico"
-  }
+  },
+  "custom": [
+    {
+      "name": "CalcoloCampione",
+      "title": "Calcolo del campione",
+      "description": "Calcolo per tipologia, estrazione deterministica e verbale con fotografia della fonte.",
+      "role": "section",
+      "pageId": "campione-atti",
+      "position": "top"
+    }
+  ]
 }

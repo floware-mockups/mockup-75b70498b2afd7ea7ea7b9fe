@@ -249,72 +249,90 @@
         "Riferimento",
         "Esito",
         "Criticità",
-        "Rimedio"
+        "Rimedio",
+        "Scheda di controllo",
+        "Atto PNRR"
       ],
       "rows": [
         [
           "Determinazione 14",
           "Regolarità contabile",
-          "Regole interne Lumo",
+          "Regolamento dei controlli interni; art. 147-bis TUEL",
           "Conforme",
           "Nessuna rilevata",
-          "Nessuno"
+          "Nessuno",
+          "—",
+          "Automatico"
         ],
         [
           "Liquidazione 09",
           "Documenti di spesa",
-          "Regole interne Vela",
+          "Regolamento di contabilità",
           "Conforme",
           "Nessuna rilevata",
-          "Nessuno"
+          "Nessuno",
+          "—",
+          "Automatico"
         ],
         [
           "Ordinanza 06",
           "Motivazione",
-          "Indirizzi Nubi",
+          "Art. 147-bis TUEL",
           "Da integrare",
           "Motivazione incompleta",
-          "Aggiungere le ragioni della decisione"
+          "Aggiungere le ragioni della decisione",
+          "—",
+          "Automatico"
         ],
         [
           "Contratto 11",
           "Coerenza con la programmazione",
-          "Piano Lumo",
+          "DUP/PEG",
           "Da verificare",
           "Riferimento non trovato",
-          "Collegare l'atto al piano approvato"
+          "Collegare l'atto al piano approvato",
+          "—",
+          "Automatico"
         ],
         [
           "Decreto 05",
           "Regolarità amministrativa",
-          "Regole interne Vela",
+          "Regolamento dei controlli interni; D.Lgs. 33/2013",
           "Conforme",
           "Nessuna rilevata",
-          "Nessuno"
+          "Nessuno",
+          "—",
+          "Automatico"
         ],
         [
           "Determinazione 15",
           "Coerenza con la programmazione",
-          "Piano Vela",
+          "PIAO - rischi corruttivi",
           "Da integrare",
           "Richiamo al piano incompleto",
-          "Completare il riferimento nel testo"
+          "Completare il riferimento nel testo",
+          "—",
+          "Automatico"
         ],
         [
           "Liquidazione 10",
           "Regolarità contabile",
-          "Regole interne Nubi",
+          "Regolamento di contabilità",
           "In verifica",
           "Da verificare",
-          "Da definire"
+          "Da definire",
+          "—",
+          "Automatico"
         ],
         [
           "Ordinanza 07",
           "Forma e motivazione",
-          "Regole interne Vela",
+          "D.Lgs. 36/2023 (contratti); Disciplina PNRR",
           "Direttiva pronta",
           "Rimedio da attuare",
-          "Rivedere il testo prima della chiusura"
+          "Rivedere il testo prima della chiusura",
+          "—",
+          "Automatico"
         ]
       ],
       "form": [
@@ -324,7 +342,20 @@
         "Esito",
         "Criticità",
         "Rimedio"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 7,
+            "options": [
+              "Automatico",
+              "Sì",
+              "No"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "verbali",
@@ -441,6 +472,13 @@
       "role": "section",
       "pageId": "campione-atti",
       "position": "top"
+    },
+    {
+      "name": "DettaglioSchedaControllo",
+      "title": "Dettaglio e scheda di controllo",
+      "description": "Checklist collegata alla riga, riconoscimento PNRR e aggiornamento dell’esito in memoria.",
+      "role": "detail",
+      "pageId": "verifiche-e-direttive"
     }
   ]
 }
